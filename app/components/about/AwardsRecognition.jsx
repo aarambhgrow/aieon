@@ -54,7 +54,7 @@ export default function AwardsRecognition() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.08, ease: 'easeOut' }}
-                className="rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden hover:border-[#F1B030]/60 hover:shadow-md transition-all duration-300"
+                className="rounded-md border border-slate-200 bg-white shadow-sm overflow-hidden hover:border-[#F1B030]/60 hover:shadow-md transition-all duration-300"
               >
                 <div className="aspect-[4/3] bg-slate-50 flex items-center justify-center">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -77,7 +77,7 @@ export default function AwardsRecognition() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1, ease: 'easeOut' }}
-                className="rounded-2xl border border-dashed border-slate-300 bg-white/70 backdrop-blur-sm aspect-[4/3] flex flex-col items-center justify-center gap-3 text-slate-400 hover:border-[#1A4A75]/30 transition-colors"
+                className="rounded-md border border-dashed border-slate-300 bg-white/70 backdrop-blur-sm aspect-[4/3] flex flex-col items-center justify-center gap-3 text-slate-400 hover:border-[#1A4A75]/30 transition-colors"
               >
                 <Award className="w-7 h-7 text-slate-300" strokeWidth={1.5} />
                 <span className="text-[11px] font-medium tracking-wide text-slate-500">

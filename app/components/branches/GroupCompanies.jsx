@@ -29,22 +29,22 @@ const COMPANIES = [
 
 export default function GroupCompanies() {
   return (
-    <section className="py-16 lg:py-20 bg-slate-950 text-white border-b border-slate-800 relative overflow-hidden">
+    <section className="py-10 sm:py-16 lg:py-20 bg-slate-950 text-white border-b border-slate-800 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         {/* HEADER */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 border-b border-slate-800 pb-8">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 gap-4 sm:gap-6 border-b border-slate-800 pb-6 sm:pb-8">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="max-w-xl"
           >
-            <span className="text-[10px] font-mono tracking-widest uppercase text-[#F1B030] block mb-2">
+            <span className="text-[10px] font-mono tracking-widest uppercase text-[#F1B030] block mb-1.5 sm:mb-2">
               // AIMS GROUP OF COMPANIES
             </span>
 
-            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">
+            <h2 className="text-xl sm:text-3xl font-bold tracking-tight">
               A Group Built for{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-[#DFA01F] to-[#F1B030]">
                 Growth
@@ -80,12 +80,12 @@ export default function GroupCompanies() {
                   duration: 0.4,
                   delay: idx * 0.1,
                 }}
-                className="py-6 lg:py-8 group flex flex-col lg:flex-row lg:items-center justify-between gap-6 hover:bg-slate-900/40 px-4 rounded-xl transition-all"
+                className="py-5 sm:py-6 lg:py-8 group flex flex-col lg:flex-row lg:items-center justify-between gap-4 sm:gap-6 hover:bg-slate-900/40 px-3 sm:px-4 rounded-md transition-all"
               >
 
                 {/* LEFT */}
-                <div className="flex items-center gap-6 lg:w-1/3">
-                  <span className="text-xs font-mono text-slate-500 group-hover:text-[#F1B030] transition-colors">
+                <div className="flex items-start sm:items-center gap-3 sm:gap-6 lg:w-1/3">
+                  <span className="text-xs font-mono text-slate-500 group-hover:text-[#F1B030] transition-colors pt-0.5 sm:pt-0">
                     {comp.tag}
                   </span>
 
@@ -94,7 +94,7 @@ export default function GroupCompanies() {
                       {comp.category}
                     </span>
 
-                    <h3 className="text-lg sm:text-xl font-bold text-white group-hover:text-[#F1B030] transition-colors">
+                    <h3 className="text-base sm:text-xl font-bold text-white group-hover:text-[#F1B030] transition-colors">
                       {comp.name}
                     </h3>
                   </div>
@@ -108,9 +108,9 @@ export default function GroupCompanies() {
                 </div>
 
                 {/* RIGHT */}
-                <div className="flex items-center justify-end lg:w-auto pt-4 lg:pt-0 border-t border-slate-900 lg:border-t-0">
-                  <div className="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 text-[#F1B030] flex items-center justify-center group-hover:bg-[#F1B030] group-hover:text-slate-950 transition-all">
-                    <Icon className="w-4 h-4" />
+                <div className="flex items-center justify-end lg:w-auto pt-2 lg:pt-0">
+                  <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-md bg-slate-900 border border-slate-800 text-[#F1B030] flex items-center justify-center group-hover:bg-[#F1B030] group-hover:text-slate-950 transition-all">
+                    <Icon className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                   </div>
                 </div>
 

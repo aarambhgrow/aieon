@@ -71,14 +71,14 @@ export default function Hero() {
 
             <Link
               href="/services"
-              className="px-5 py-2.5 rounded-lg bg-[#F1B030] text-slate-950 text-xs font-bold transition-all hover:bg-[#d89c26] shadow-md"
+              className="px-5 py-2.5 rounded-md bg-[#F1B030] text-slate-950 text-xs font-bold transition-all hover:bg-[#d89c26] shadow-md"
             >
               Explore Services
             </Link>
 
             <Link
               href="/contact"
-              className="px-5 py-2.5 rounded-lg bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-semibold transition-all hover:bg-white/20"
+              className="px-5 py-2.5 rounded-md bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-semibold transition-all hover:bg-white/20"
             >
               Quick Enquiry
             </Link>

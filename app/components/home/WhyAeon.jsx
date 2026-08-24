@@ -62,7 +62,7 @@ export default function WhyAeon() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            className="lg:col-span-5 bg-gradient-to-br from-[#1a4a75] to-[#0f2d4a] p-8 sm:p-10 rounded-2xl text-white flex flex-col justify-between shadow-lg relative overflow-hidden group"
+            className="lg:col-span-5 bg-gradient-to-br from-[#1a4a75] to-[#0f2d4a] p-8 sm:p-10 rounded-md text-white flex flex-col justify-between shadow-lg relative overflow-hidden group"
           >
             {/* Ambient internal lighting */}
             <div className="absolute -right-12 -bottom-12 w-48 h-48 bg-[#F1B030]/10 rounded-full blur-2xl pointer-events-none" />
@@ -94,7 +94,7 @@ export default function WhyAeon() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1, ease: "easeOut" }}
                 whileHover={{ y: -3, transition: { duration: 0.2 } }}
-                className="bg-white/90 backdrop-blur-sm border border-slate-200/90 p-5 rounded-2xl hover:border-[#F1B030]/60 transition-all duration-300 shadow-sm hover:shadow-md flex flex-col justify-between group relative overflow-hidden"
+                className="bg-white/90 backdrop-blur-sm border border-slate-200/90 p-5 rounded-md hover:border-[#F1B030]/60 transition-all duration-300 shadow-sm hover:shadow-md flex flex-col justify-between group relative overflow-hidden"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
@@ -114,9 +114,7 @@ export default function WhyAeon() {
               </motion.div>
             ))}
           </div>
-
         </div>
-
       </div>
     </section>
   );

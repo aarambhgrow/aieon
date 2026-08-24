@@ -249,7 +249,7 @@ export default function Header() {
                 hover:bg-[#DFA01F]
                 text-[#0B2B43]
                 py-3
-                rounded-lg
+                rounded-md
                 font-medium
                 text-sm
                 tracking-wide

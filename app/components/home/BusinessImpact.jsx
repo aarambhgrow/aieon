@@ -76,7 +76,7 @@ export default function BusinessImpact() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.1, ease: "easeOut" }}
               whileHover={{ y: -2, transition: { duration: 0.2 } }}
-              className="flex flex-col items-center text-center relative group p-2.5 sm:p-3 rounded-xl hover:bg-slate-50/60 transition-colors duration-300"
+              className="flex flex-col items-center text-center relative group p-2.5 sm:p-3 rounded-md hover:bg-slate-50/60 transition-colors duration-300"
             >
               <span className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#1a4a75] tracking-tight mb-0.5">
                 <Counter value={stat.value} />

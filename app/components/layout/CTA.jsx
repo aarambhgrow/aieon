@@ -102,7 +102,7 @@ export default function CTA() {
 
                   <Link 
                     href="/contact" 
-                    className="inline-flex items-center justify-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700/80 px-3.5 py-2.5 rounded-xl font-semibold text-[11px] sm:text-xs transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700/80 px-3.5 py-2.5 rounded-md font-semibold text-[11px] sm:text-xs transition-all duration-300"
                   >
                     <PhoneCall className="w-3 h-3 text-[#F1B030]" />
                     <span>Inquire</span>

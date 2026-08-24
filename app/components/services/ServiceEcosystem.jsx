@@ -26,11 +26,11 @@ export default function ServiceEcosystem() {
   ];
 
   return (
-    <section className="py-16 lg:py-18 bg-white border-b border-slate-200">
+    <section className="py-12 sm:py-16 lg:py-20 bg-white border-b border-slate-200 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1A4A75]/5 border border-[#1A4A75]/10 mb-3">
             <span className="w-1.5 h-1.5 rounded-full bg-[#F1B030]" />
             <span className="text-[#1A4A75] text-[10px] font-bold tracking-widest uppercase">
@@ -42,12 +42,12 @@ export default function ServiceEcosystem() {
           </h2>
         </div>
 
-        {/* Clean, Modern List/Timeline Structure with Connecting Accent */}
+        {/* Responsive Timeline & Card Container */}
         <div className="relative max-w-4xl mx-auto">
-          {/* Vertical subtle track line for desktop view */}
-          <div className="hidden md:block absolute left-[39px] top-8 bottom-8 w-0.5 bg-gradient-to-b from-[#1A4A75]/20 via-[#F1B030]/40 to-[#1A4A75]/20" />
+          {/* Continuous Track Line calibrated for mobile through desktop */}
+          <div className="absolute left-6 sm:left-8 md:left-[39px] top-6 bottom-6 w-0.5 bg-gradient-to-b from-[#1A4A75]/20 via-[#F1B030]/40 to-[#1A4A75]/20" />
 
-          <div className="space-y-8 md:space-y-12">
+          <div className="space-y-6 sm:space-y-8 md:space-y-12">
             {blocks.map((b, idx) => {
               const Icon = b.icon;
               return (
@@ -57,23 +57,25 @@ export default function ServiceEcosystem() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: idx * 0.1 }}
-                  className="relative flex flex-col md:flex-row items-start md:items-center gap-6 group"
+                  className="relative flex flex-row items-start md:items-center gap-4 sm:gap-6 group"
                 >
-                  {/* Icon & Number Badge Node */}
-                  <div className="flex items-center gap-4 md:block relative z-10">
-                    <div className="w-20 h-20 rounded-md bg-slate-900 border border-slate-800 text-[#F1B030] flex flex-col items-center justify-center shadow-lg group-hover:scale-105 group-hover:border-[#F1B030]/50 transition-all duration-300 shrink-0">
-                      <Icon className="w-6 h-6 mb-1" />
-                      <span className="text-[10px] font-mono text-slate-400 font-bold">// 0{idx + 1}</span>
+                  {/* Responsive Icon Node */}
+                  <div className="relative z-10 shrink-0">
+                    <div className="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 rounded-md sm:rounded-md bg-slate-900 border border-slate-800 text-[#F1B030] flex flex-col items-center justify-center shadow-md group-hover:scale-105 group-hover:border-[#F1B030]/50 transition-all duration-300">
+                      <Icon className="w-5 h-5 sm:w-6 sm:h-6 mb-0.5 sm:mb-1" />
+                      <span className="text-[8px] sm:text-[10px] font-mono text-slate-400 font-bold">
+                        // 0{idx + 1}
+                      </span>
                     </div>
                   </div>
 
-                  {/* Content Block (Clean row design instead of standard boxed card) */}
-                  <div className="flex-1 bg-slate-50/70 hover:bg-slate-50 border border-slate-200/80 hover:border-slate-300 rounded-md p-6 transition-all duration-300">
-                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
-                      <h3 className="text-lg lg:text-xl font-bold text-[#1A4A75]">
+                  {/* Responsive Content Card */}
+                  <div className="flex-1 min-w-0 bg-slate-50/70 hover:bg-slate-50 border border-slate-200/80 hover:border-slate-300 rounded-md sm:rounded-md p-4 sm:p-6 transition-all duration-300">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 sm:gap-2 mb-2">
+                      <h3 className="text-base sm:text-lg lg:text-xl font-bold text-[#1A4A75] truncate">
                         {b.title}
                       </h3>
-                      <span className="self-start sm:self-auto text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full bg-white text-[#1A4A75] border border-slate-200 shadow-2xs">
+                      <span className="self-start sm:self-auto text-[9px] sm:text-[10px] font-bold tracking-widest uppercase px-2.5 py-0.5 sm:py-1 rounded-full bg-white text-[#1A4A75] border border-slate-200 shadow-2xs">
                         {b.badge}
                       </span>
                     </div>

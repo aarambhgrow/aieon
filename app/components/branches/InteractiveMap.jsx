@@ -187,7 +187,6 @@ export default function InteractiveMap() {
                     exit={{ opacity: 0 }}
                     transition={{ duration: 0.4 }}
                     onError={() => {
-                      // Fallback if local image /images/[name].jpg is missing or broken
                       if (imgSrc !== selectedLoc.fallbackImg) {
                         setImgSrc(selectedLoc.fallbackImg);
                       }
@@ -231,22 +230,22 @@ export default function InteractiveMap() {
 
             </div>
 
-            {/* Quick-Select Strip below Card */}
-            <div className="mt-4 flex items-center gap-1.5 overflow-x-auto pb-2 scrollbar-none">
+            {/* Quick-Select Strip below Card: Grid on Mobile (No Scroll), Original Flex Scroll on Web */}
+            <div className="mt-4 grid grid-cols-3 sm:flex sm:items-center gap-1.5 sm:overflow-x-auto sm:pb-2 scrollbar-none">
               {LOCATIONS.map((loc) => {
                 const isSelected = selectedLoc.id === loc.id;
                 return (
                   <button
                     key={loc.id}
                     onClick={() => handleLocationChange(loc)}
-                    className={`px-3 py-1.5 rounded-md text-[11px] font-bold tracking-tight whitespace-nowrap transition-all flex items-center gap-1 shrink-0 ${
+                    className={`w-full sm:w-auto px-2.5 sm:px-3 py-1.5 rounded-md text-[10px] sm:text-[11px] font-bold tracking-tight transition-all flex items-center justify-center sm:justify-start gap-1 sm:shrink-0 ${
                       isSelected 
                         ? 'bg-[#0F2D4A] text-[#F1B030] shadow-sm ring-1 ring-[#F1B030]/50' 
                         : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                     }`}
                   >
-                    <span>{loc.name}</span>
-                    {isSelected && <ArrowUpRight className="w-3 h-3" />}
+                    <span className="truncate sm:whitespace-nowrap">{loc.name}</span>
+                    {isSelected && <ArrowUpRight className="w-3 h-3 shrink-0" />}
                   </button>
                 );
               })}

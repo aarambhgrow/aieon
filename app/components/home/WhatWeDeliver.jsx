@@ -101,14 +101,14 @@ export default function WhatWeDeliver() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.08, ease: "easeOut" }}
                 whileHover={{ y: -4, transition: { duration: 0.2 } }}
-                className="relative bg-gradient-to-br from-white/[0.06] to-white/[0.01] border border-white/10 p-6 rounded-2xl hover:border-[#F1B030]/50 transition-all duration-300 group shadow-xl backdrop-blur-md flex flex-col justify-between overflow-hidden"
+                className="relative bg-gradient-to-br from-white/[0.06] to-white/[0.01] border border-white/10 p-6 rounded-md hover:border-[#F1B030]/50 transition-all duration-300 group shadow-xl backdrop-blur-md flex flex-col justify-between overflow-hidden"
               >
                 {/* Subtle top hover illumination line */}
                 <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#F1B030]/0 group-hover:via-[#F1B030] to-transparent transition-all duration-500" />
 
                 <div>
                   <div className="flex items-center justify-between mb-5">
-                    <div className="w-11 h-11 bg-white/5 border border-white/10 rounded-xl flex items-center justify-center text-[#F1B030] group-hover:bg-[#F1B030] group-hover:text-[#07131D] transition-all duration-300 shadow-inner">
+                    <div className="w-11 h-11 bg-white/5 border border-white/10 rounded-md flex items-center justify-center text-[#F1B030] group-hover:bg-[#F1B030] group-hover:text-[#07131D] transition-all duration-300 shadow-inner">
                       <IconComponent className="w-5 h-5" />
                     </div>
                     <span className="text-[10px] font-mono tracking-widest uppercase px-2.5 py-1 rounded-md bg-white/5 text-slate-400 border border-white/5">
@@ -123,7 +123,7 @@ export default function WhatWeDeliver() {
                   {/* Offerings list tags */}
                   <div className="flex flex-wrap gap-2 mb-2">
                     {item.offerings.map((offering, oIdx) => (
-                      <span key={oIdx} className="inline-flex items-center gap-1.5 text-xs text-slate-300 bg-white/[0.04] border border-white/10 px-2.5 py-1 rounded-lg">
+                      <span key={oIdx} className="inline-flex items-center gap-1.5 text-xs text-slate-300 bg-white/[0.04] border border-white/10 px-2.5 py-1 rounded-md">
                         <CheckCircle2 className="w-3 h-3 text-[#F1B030]" />
                         {offering}
                       </span>
@@ -134,7 +134,7 @@ export default function WhatWeDeliver() {
                 {/* Clickable Card Link Wrapper matching UX flow */}
                 <Link 
                   href={item.href}
-                  className="absolute inset-0 z-10 focus:outline-none focus:ring-2 focus:ring-[#F1B030]/50 rounded-2xl"
+                  className="absolute inset-0 z-10 focus:outline-none focus:ring-2 focus:ring-[#F1B030]/50 rounded-md"
                   aria-label={`Explore ${item.title}`}
                 />
               </motion.div>

@@ -75,7 +75,7 @@ export default function CoreValues() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: idx * 0.15 }}
-                className="group relative rounded-xl overflow-hidden h-[240px] sm:h-[260px] lg:h-[280px] p-5 sm:p-6 lg:p-7 flex flex-col justify-between shadow-sm"
+                className="group relative rounded-md overflow-hidden h-[240px] sm:h-[260px] lg:h-[280px] p-5 sm:p-6 lg:p-7 flex flex-col justify-between shadow-sm"
               >
                 {/* Background Image with Hover Scale */}
                 <div
@@ -88,7 +88,7 @@ export default function CoreValues() {
 
                 {/* Top Row: Icon Box & Number */}
                 <div className="relative z-10 flex items-center justify-between">
-                  <div className="w-[34px] h-[34px] sm:w-[38px] sm:h-[38px] rounded-lg bg-white/10 backdrop-blur-[10px] border border-white/15 flex items-center justify-center text-[#F1B030]">
+                  <div className="w-[34px] h-[34px] sm:w-[38px] sm:h-[38px] rounded-md bg-white/10 backdrop-blur-[10px] border border-white/15 flex items-center justify-center text-[#F1B030]">
                     <IconComp className="w-4 h-4 sm:w-5 sm:h-5" />
                   </div>
                   <span className="font-[family-name:var(--font-manrope)] text-[18px] sm:text-[22px] font-[800] text-[#F1B030] tracking-[-0.02em]">

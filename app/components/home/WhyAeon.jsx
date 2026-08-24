@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion';
 import { CheckCircle2, ArrowRight } from 'lucide-react';
 
-export default function WhyAims() {
+export default function WhyAeon() {
   const reasons = [
     { title: "Trusted Brand Partnerships", desc: "Collaborating with global engineering leaders to deliver uncompromising reliability." },
     { title: "Experienced Professionals", desc: "Industry veterans dedicated to solving complex operational challenges." },
@@ -46,7 +46,7 @@ export default function WhyAims() {
           </div>
 
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1a4a75] tracking-tight mb-3 leading-snug">
-            Why Businesses Choose <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1a4a75] via-[#DFA01F] to-[#F1B030]">AIMS</span>
+            Why Businesses Choose <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1a4a75] via-[#DFA01F] to-[#F1B030]">AEON</span>
           </h2>
           <p className="text-[11px] sm:text-xs text-slate-500 font-medium leading-relaxed">
             Built on a foundation of trust, quality workmanship, and customer-first values.

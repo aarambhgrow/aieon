@@ -22,7 +22,7 @@ export default function PropelIndustries() {
             <div className="relative rounded-md overflow-hidden shadow-xl border border-slate-200 aspect-[16/10] bg-slate-900">
               <div 
                 className="absolute inset-0 bg-cover bg-center transition-transform duration-700 hover:scale-105"
-                style={{ backgroundImage: `url('/images/s3.jpg')` }}
+                style={{ backgroundImage: `url('/images/ss3.jpg')` }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent" />
               

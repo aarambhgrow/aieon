@@ -2,14 +2,14 @@
 
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
-import Hero from '../components/group/Hero';
-import InteractiveMap from '../components/group/InteractiveMap';
-import BranchDirectory from '../components/group/BranchDirectory';
-import GroupCompanies from '../components/group/GroupCompanies';
-import GroupEcosystem from '../components/group/GroupEcosystem';
+import Hero from '../components/branches/Hero';
+import InteractiveMap from '../components/branches/InteractiveMap';
+import BranchDirectory from '../components/branches/BranchDirectory';
+import GroupCompanies from '../components/branches/GroupCompanies';
+import GroupEcosystem from '../components/branches/GroupEcosystem';
 import CallToAction from '../components/layout/CTA';
 
-export default function GroupPage() {
+export default function BranchPage() {
   return (
     <div className="">
       <Header />

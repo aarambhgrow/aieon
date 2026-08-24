@@ -3,7 +3,7 @@ import Hero from './components/home/Hero';
 import BrandPortfolio from './components/home/BrandPortfolio';
 import BusinessImpact from './components/home/BusinessImpact';
 import WhatWeDeliver from './components/home/WhatWeDeliver';
-import WhyAims from './components/home/WhyAims';
+import WhyAeon from './components/home/WhyAeon';
 import CallToAction from './components/layout/CTA';
 import Footer from './components/layout/Footer';
 
@@ -16,7 +16,7 @@ export default function Home() {
         <BrandPortfolio />
         <BusinessImpact />
         <WhatWeDeliver />
-        <WhyAims />
+        <WhyAeon />
         <CallToAction />
       </main>
       <Footer />

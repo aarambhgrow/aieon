@@ -10,7 +10,7 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <div
           className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-70"
-          style={{ backgroundImage: `url('/images/g-bg.png')` }}
+          style={{ backgroundImage: `url('/images/b-bg.png')` }}
         />
       </div>
 

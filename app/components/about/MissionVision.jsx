@@ -10,7 +10,7 @@ const CARDS = [
     title: 'Our Mission',
     desc: 'Our core mission and long-term vision anchor every initiative, ensuring sustained partnership and industrial leadership.',
     icon: Target,
-    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80',
   },
   {
     number: '02',
@@ -26,7 +26,7 @@ export default function CoreValues() {
   return (
     <section className="bg-[#FFFFFF] py-10 sm:py-12 lg:py-10 overflow-hidden">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Section Header */}
         <div className="max-w-[680px] mb-8 sm:mb-10 lg:mb-12">
           <motion.div
@@ -78,7 +78,7 @@ export default function CoreValues() {
                 className="group relative rounded-xl overflow-hidden h-[240px] sm:h-[260px] lg:h-[280px] p-5 sm:p-6 lg:p-7 flex flex-col justify-between shadow-sm"
               >
                 {/* Background Image with Hover Scale */}
-                <div 
+                <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-[650ms] group-hover:scale-[1.05]"
                   style={{ backgroundImage: `url(${card.image})` }}
                 />
@@ -101,7 +101,7 @@ export default function CoreValues() {
                   <div className="font-[family-name:var(--font-inter)] text-[10px] sm:text-[11px] font-[600] text-[#F1B030] tracking-[0.2em] uppercase mb-1.5">
                     {card.label}
                   </div>
-                  
+
                   <h3 className="font-[family-name:var(--font-manrope)] text-[18px] sm:text-[20px] font-[800] text-white tracking-tight mb-1.5">
                     {card.title}
                   </h3>

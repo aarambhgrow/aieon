@@ -94,16 +94,16 @@ export default function Header() {
               }`} />
             </Link>
 
-            {/* Group Link */}
+            {/* Bracnhes Link */}
             <Link
-              href="/group"
+              href="/branches"
               className={`group relative py-1 transition-colors duration-300 ${
-                pathname === '/group' ? 'text-[#F1B030]' : 'hover:text-[#F1B030]'
+                pathname === '/branches' ? 'text-[#F1B030]' : 'hover:text-[#F1B030]'
               }`}
             >
-              Group
+              Branches
               <span className={`absolute bottom-0 left-1/2 h-[1.5px] -translate-x-1/2 bg-[#F1B030] rounded-full transition-all duration-300 ${
-                pathname === '/group' ? 'w-full' : 'w-0 group-hover:w-full'
+                pathname === '/branches' ? 'w-full' : 'w-0 group-hover:w-full'
               }`} />
             </Link>
 
@@ -219,13 +219,13 @@ export default function Header() {
           </Link>
 
           <Link
-            href="/group"
+            href="/branches"
             onClick={() => setMobileMenuOpen(false)}
             className={`block py-2.5 text-sm font-medium ${
-              pathname === '/group' ? 'text-[#F1B030]' : 'text-slate-200 hover:text-[#F1B030]'
+              pathname === '/branches' ? 'text-[#F1B030]' : 'text-slate-200 hover:text-[#F1B030]'
             }`}
           >
-            Group
+            Branches
           </Link>
 
           <Link

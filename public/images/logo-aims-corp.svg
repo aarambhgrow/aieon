@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none" width="280" height="64">
+  <!-- Geometric Emblem with Shield / Fluid droplet accent -->
+  <g transform="translate(4, 8)">
+    <rect x="0" y="0" width="48" height="48" rx="8" fill="#0F2D4A" stroke="#34D399" stroke-width="2"/>
+    <path d="M24 10 L38 38 L32 38 L24 22 L16 38 L10 38 Z" fill="#34D399"/>
+    <!-- Fluid drop -->
+    <path d="M24 22 C21 27 19 29 19 32 C19 35 21.2 37 24 37 C26.8 37 29 35 29 32 C29 29 27 27 24 22 Z" fill="#F1B030"/>
+  </g>
+  <!-- Typography -->
+  <text x="64" y="32" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="22" fill="#FFFFFF" letter-spacing="1.5">AIMS</text>
+  <text x="132" y="32" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="14" fill="#34D399" letter-spacing="1">CORPORATION</text>
+  <rect x="64" y="38" width="185" height="15" rx="3" fill="#34D399" fill-opacity="0.18" stroke="#34D399" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="69" y="49" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="8.5" fill="#34D399" letter-spacing="1.4">EXXONMOBIL LUBRICANTS &amp; FLUIDS</text>
+</svg>

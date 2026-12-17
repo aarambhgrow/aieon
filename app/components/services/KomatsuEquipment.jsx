@@ -1,14 +1,20 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { CheckCircle2, ArrowRight } from 'lucide-react';
+import { CheckCircle2, ArrowRight, ShieldCheck, FileText } from 'lucide-react';
 import Link from 'next/link';
 
 export default function KomatsuEquipment() {
-  const services = ['Sales', 'Service', 'Spare Parts'];
+  const offerings = ['Authorized Sales & Financing', 'KOMTRAX Remote Telemetry', 'Factory Certified Rebuilds'];
+  const specs = [
+    { label: 'Operating Weight', value: '20.5 - 45.0 Tons' },
+    { label: 'Engine Output', value: '148 - 362 HP Komatsu' },
+    { label: 'Hydraulics', value: 'HydrauMind CLSS High Pressure' },
+    { label: 'Key Series', value: 'PC210-10M0, PC300 & PC450' },
+  ];
 
   return (
-    <section className="py-16 lg:py-16 bg-slate-50 border-b border-slate-200 overflow-hidden">
+    <section id="komatsu" className="py-16 lg:py-24 bg-slate-50 border-b border-slate-200 overflow-hidden scroll-mt-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
           
@@ -20,45 +26,68 @@ export default function KomatsuEquipment() {
             transition={{ duration: 0.6 }}
             className="lg:col-span-6 order-2 lg:order-1"
           >
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1A4A75]/5 border border-[#1A4A75]/10 mb-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#0B2545]/10 border border-[#0B2545]/20 text-[#0B2545] text-[10px] font-mono tracking-widest uppercase mb-4 font-bold">
               <span className="w-1.5 h-1.5 rounded-full bg-[#F1B030]" />
-              <span className="text-[#1A4A75] text-[10px] font-bold tracking-widest uppercase">
-                Komatsu Equipment
-              </span>
+              <span>AIMS SALES &amp; SERVICES // HEAVY MINING</span>
             </div>
 
-            <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-[#1A4A75] tracking-tight mb-3">
-              Komatsu <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1a4a75] via-[#DFA01F] to-[#F1B030]">Equipment</span>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-bold uppercase tracking-tight text-[#07131D] mb-4">
+              Komatsu <span className="text-[#D97706]">Heavy Earthmovers &amp; Mining</span>
             </h2>
 
-            <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-5 font-medium">
-              Built for extreme durability and advanced productivity, our Komatsu lineup features cutting-edge technology and robust earthmoving capabilities designed to excel in the toughest terrain.
+            <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-6 font-normal">
+              Built for extreme durability and advanced productivity, our Komatsu excavator lineup features cutting-edge Japanese engineering and robust earthmoving capabilities designed to excel in Gujarat&apos;s toughest quarries.
             </p>
 
-            <div className="mb-6">
-              <span className="text-[11px] font-bold text-[#0F2D4A] uppercase tracking-wider block mb-2.5">
-                Core Offerings:
+            {/* Technical Specifications Matrix */}
+            <div className="bg-white border border-slate-200/90 rounded-md p-5 mb-6 shadow-sm">
+              <span className="text-[10px] font-mono font-bold text-slate-500 uppercase tracking-widest block mb-3">
+                {"// TECHNICAL SPECIFICATION SHEET:"}
               </span>
+              <div className="grid grid-cols-2 gap-3">
+                {specs.map((sp, idx) => (
+                  <div key={idx} className="bg-slate-50 p-3 rounded-md border border-slate-200/70 shadow-xs">
+                    <span className="text-[10px] text-slate-500 font-medium block truncate uppercase tracking-wider">{sp.label}</span>
+                    <span className="text-sm text-[#07131D] font-heading font-bold block truncate mt-0.5">{sp.value}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Core Offerings */}
+            <div className="mb-7">
               <div className="flex flex-wrap gap-2">
-                {services.map((item, idx) => (
-                  <div key={idx} className="flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-white border border-slate-200 text-[#0F2D4A] text-xs font-semibold shadow-sm">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-[#F1B030]" />
+                {offerings.map((item, idx) => (
+                  <div key={idx} className="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 text-[#07131D] text-xs font-semibold shadow-xs">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
                     {item}
                   </div>
                 ))}
               </div>
             </div>
 
-            <Link 
-              href="/contact" 
-              className="inline-flex items-center gap-2 bg-[#0F2D4A] hover:bg-[#1A4A75] text-white px-5 py-2.5 rounded-md font-bold text-xs transition-all shadow-md group"
-            >
-              Request Specifications
-              <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform text-[#F1B030]" />
-            </Link>
+            {/* Action Buttons - Rounded Full Signature Pills */}
+            <div className="flex flex-wrap items-center gap-3">
+              <Link 
+                href="/contact" 
+                className="bg-[#07131D] hover:bg-[#1A4A75] text-[#F1B030] px-7 py-3.5 rounded-full font-heading font-bold text-xs uppercase tracking-wider transition-all shadow-md flex items-center gap-2 group cursor-pointer hover:-translate-y-0.5"
+              >
+                <span>Inquire Komatsu Excavators</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </Link>
+              
+              <Link 
+                href="/contact" 
+                className="inline-flex items-center gap-2 text-xs font-heading font-bold uppercase tracking-wider text-[#07131D] hover:text-[#D97706] px-6 py-3.5 border border-slate-300 rounded-full hover:bg-white transition-colors"
+              >
+                <FileText className="w-4 h-4 text-[#F1B030]" />
+                <span>Technical Dossier</span>
+              </Link>
+            </div>
+
           </motion.div>
 
-          {/* Right Visual Card */}
+          {/* Right Visual Card with Real Crisp Image */}
           <motion.div 
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -66,20 +95,29 @@ export default function KomatsuEquipment() {
             transition={{ duration: 0.6 }}
             className="lg:col-span-6 relative order-1 lg:order-2"
           >
-            <div className="relative rounded-md overflow-hidden shadow-xl border border-slate-200 aspect-[16/10] bg-slate-900">
+            <div className="relative rounded-md overflow-hidden shadow-2xl border border-slate-200 aspect-[16/11] bg-slate-100 group">
               <div 
-                className="absolute inset-0 bg-cover bg-center transition-transform duration-700 hover:scale-105"
+                className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
                 style={{ backgroundImage: `url('/images/s2.jpg')` }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#07131D]/70 via-transparent to-transparent pointer-events-none" />
               
-              <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between">
-                <span className="px-3 py-1 rounded-full bg-[#1A4A75]/90 text-[#F1B030] text-[10px] font-bold tracking-widest uppercase backdrop-blur-md border border-white/10">
-                  Global Standard
+              <div className="absolute top-5 left-5">
+                <span className="px-4 py-1.5 rounded-full bg-[#07131D]/85 text-[#F1B030] text-xs font-mono font-bold tracking-wider uppercase backdrop-blur-md shadow-lg border border-white/10">
+                  Komatsu Authorized
                 </span>
-                <span className="text-white text-xs font-mono font-bold">// 02</span>
+              </div>
+
+              <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between text-white">
+                <div className="flex items-center gap-2 text-xs font-semibold">
+                  <ShieldCheck className="w-4 h-4 text-[#F1B030]" />
+                  <span>Heavy Mining &amp; Earthmoving Grade</span>
+                </div>
+                <span className="text-[#F1B030] text-xs font-mono font-bold">{"// SPEC-02"}</span>
               </div>
             </div>
+            
+            <div className="absolute -bottom-6 -right-6 w-48 h-48 bg-[#F1B030]/15 rounded-full blur-3xl -z-10 pointer-events-none" />
           </motion.div>
 
         </div>

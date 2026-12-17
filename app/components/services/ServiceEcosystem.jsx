@@ -1,93 +1,124 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { ShoppingCart, Wrench, Settings } from 'lucide-react';
+import { ShoppingCart, Wrench, Settings, ArrowRight, ShieldCheck } from 'lucide-react';
+import Link from 'next/link';
 
 export default function ServiceEcosystem() {
   const blocks = [
     {
-      title: 'Sales',
-      description: 'Helping you select the right equipment and solution tailored specifically to your operational requirements.',
+      step: '01',
+      title: 'Authorized Equipment Acquisition',
+      description: 'Engineering-led machine sizing, duty-cycle calculations, and flexible asset financing for Komatsu and L&T machinery tailored specifically to your site requirements.',
       icon: ShoppingCart,
-      badge: 'Expert Guidance'
+      badge: 'Factory Authorized Acquisition',
+      highlight: 'Direct OEM Dealer Pricing',
     },
     {
-      title: 'Service',
-      description: 'Professional technical support and maintenance focused strictly on maximizing equipment reliability and uptime.',
+      step: '02',
+      title: 'Certified Field Engineering & Maintenance',
+      description: 'Preventive service contracts (FMC), scheduled fluid sample audits, computerized diagnostic troubleshooting, and 24/7 mobile field service vans across Gujarat.',
       icon: Wrench,
-      badge: 'Dedicated Support'
+      badge: '24/7 Field Dispatch',
+      highlight: '< 4-Hour Response Guarantee',
     },
     {
-      title: 'Spare Parts',
-      description: 'Genuine, high-grade parts designed to support long-term maintenance and peak operational performance.',
+      step: '03',
+      title: 'Computerized Genuine Spare Parts Depots',
+      description: 'Over 12,000 active OEM part numbers stored in computerized regional warehouses in Ahmedabad, Vadodara, Surat, Rajkot, and Bhuj to ensure zero downtime.',
       icon: Settings,
-      badge: 'Authentic Quality'
-    }
+      badge: '100% Authentic OEM Stock',
+      highlight: '12,000+ Spare SKUs Stocked',
+    },
   ];
 
   return (
-    <section className="py-12 sm:py-16 lg:py-20 bg-white border-b border-slate-200 overflow-hidden">
+    <section id="service-ecosystem" className="py-16 sm:py-24 bg-white border-b border-slate-200 overflow-hidden scroll-mt-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1A4A75]/5 border border-[#1A4A75]/10 mb-3">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#F1B030]" />
-            <span className="text-[#1A4A75] text-[10px] font-bold tracking-widest uppercase">
-              Service Ecosystem
-            </span>
+        <motion.div
+          initial={{ opacity: 0, y: -30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.55 }}
+          className="text-center max-w-3xl mx-auto mb-14 sm:mb-20"
+        >
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#0B2545]/10 border border-[#0B2545]/20 text-[#0B2545] text-[10px] font-mono tracking-widest uppercase mb-4 font-bold">
+            <ShieldCheck className="w-3.5 h-3.5 text-[#D97706]" />
+            <span>LIFECYCLE ECOSYSTEM // GUARANTEED UPTIME</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1A4A75] tracking-tight">
-            Support That Keeps <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1a4a75] via-[#DFA01F] to-[#F1B030]">You Moving</span>
+          
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-bold uppercase tracking-tight text-[#07131D] mb-4">
+            Industrial Lifecycle Support <br />
+            <span className="text-[#D97706]">Keeping Mining &amp; Fleets Operational</span>
           </h2>
-        </div>
 
-        {/* Responsive Timeline & Card Container */}
-        <div className="relative max-w-4xl mx-auto">
-          {/* Continuous Track Line calibrated for mobile through desktop */}
-          <div className="absolute left-6 sm:left-8 md:left-[39px] top-6 bottom-6 w-0.5 bg-gradient-to-b from-[#1A4A75]/20 via-[#F1B030]/40 to-[#1A4A75]/20" />
+          <p className="text-slate-600 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto font-normal">
+            From initial machine commissioning through telemetry, preventive lubrication, and factory rebuilds, our end-to-end service ecosystem eliminates operational bottlenecks.
+          </p>
+        </motion.div>
 
-          <div className="space-y-6 sm:space-y-8 md:space-y-12">
-            {blocks.map((b, idx) => {
-              const Icon = b.icon;
-              return (
-                <motion.div
-                  key={b.title}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: idx * 0.1 }}
-                  className="relative flex flex-row items-start md:items-center gap-4 sm:gap-6 group"
-                >
-                  {/* Responsive Icon Node */}
-                  <div className="relative z-10 shrink-0">
-                    <div className="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 rounded-md sm:rounded-md bg-slate-900 border border-slate-800 text-[#F1B030] flex flex-col items-center justify-center shadow-md group-hover:scale-105 group-hover:border-[#F1B030]/50 transition-all duration-300">
-                      <Icon className="w-5 h-5 sm:w-6 sm:h-6 mb-0.5 sm:mb-1" />
-                      <span className="text-[8px] sm:text-[10px] font-mono text-slate-400 font-bold">
-                        // 0{idx + 1}
-                      </span>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+          {blocks.map((b, idx) => {
+            const Icon = b.icon;
+            return (
+              <motion.div
+                key={b.title}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: idx * 0.15 }}
+                className="bg-slate-50 border border-slate-200/90 rounded-md p-8 flex flex-col justify-between hover:border-[#D97706]/50 hover:shadow-xl transition-all duration-300 relative group"
+              >
+                <div>
+                  <div className="flex items-center justify-between mb-6">
+                    <span className="text-3xl font-heading font-bold text-[#F1B030] tracking-wider">
+                      {b.step}
+                    </span>
+                    <div className="w-12 h-12 rounded-md bg-white border border-slate-200 flex items-center justify-center text-[#07131D] group-hover:bg-[#07131D] group-hover:text-[#F1B030] transition-colors shadow-xs">
+                      <Icon className="w-5 h-5" />
                     </div>
                   </div>
 
-                  {/* Responsive Content Card */}
-                  <div className="flex-1 min-w-0 bg-slate-50/70 hover:bg-slate-50 border border-slate-200/80 hover:border-slate-300 rounded-md sm:rounded-md p-4 sm:p-6 transition-all duration-300">
-                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 sm:gap-2 mb-2">
-                      <h3 className="text-base sm:text-lg lg:text-xl font-bold text-[#1A4A75] truncate">
-                        {b.title}
-                      </h3>
-                      <span className="self-start sm:self-auto text-[9px] sm:text-[10px] font-bold tracking-widest uppercase px-2.5 py-0.5 sm:py-1 rounded-full bg-white text-[#1A4A75] border border-slate-200 shadow-2xs">
-                        {b.badge}
-                      </span>
-                    </div>
-                    <p className="text-slate-600 text-xs sm:text-sm leading-relaxed font-medium">
-                      {b.description}
-                    </p>
-                  </div>
-                </motion.div>
-              );
-            })}
-          </div>
+                  <span className="inline-block px-3 py-1 rounded-full bg-white text-[#07131D] text-[10px] font-mono font-bold uppercase tracking-wider mb-3 border border-slate-200">
+                    {b.badge}
+                  </span>
+
+                  <h3 className="text-xl sm:text-2xl font-heading font-bold uppercase tracking-tight text-[#07131D] mb-3">
+                    {b.title}
+                  </h3>
+
+                  <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-6 font-normal">
+                    {b.description}
+                  </p>
+                </div>
+
+                <div className="pt-4 border-t border-slate-200 flex items-center justify-between text-xs font-mono font-bold text-[#D97706]">
+                  <span>{b.highlight}</span>
+                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-[#D97706] group-hover:translate-x-1 transition-all" />
+                </div>
+              </motion.div>
+            );
+          })}
         </div>
+
+        {/* Bottom CTA Strip */}
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.4 }}
+          className="mt-12 text-center"
+        >
+          <Link
+            href="/contact"
+            className="inline-flex items-center gap-2 bg-[#07131D] hover:bg-[#1A4A75] text-[#F1B030] px-8 py-4 rounded-full font-heading font-bold text-xs uppercase tracking-wider shadow-lg transition-all hover:-translate-y-0.5"
+          >
+            <span>Initiate Lifecycle Service Contract</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        </motion.div>
 
       </div>
     </section>

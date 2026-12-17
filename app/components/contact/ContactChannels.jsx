@@ -1,161 +1,126 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Phone, MessageSquare, Mail, Building2, ArrowUpRight, MapPin } from 'lucide-react';
-
-const QUICK_CONTACTS = [
-  {
-    title: 'Call Us Directly',
-    value: '+91 99134 78044',
-    detail: 'Speak with our support & sales team',
-    icon: Phone,
-    action: 'tel:+919913478044',
-    badge: 'Direct Line'
-  },
-  {
-    title: 'WhatsApp Chat',
-    value: '+91 99134 78044',
-    detail: 'Fast chat support & inquiries',
-    icon: MessageSquare,
-    action: 'https://wa.me/919913478044',
-    badge: 'Instant'
-  },
-  {
-    title: 'Email Us',
-    value: 'info@aimsgroup.com',
-    detail: 'Send your requirements anytime',
-    icon: Mail,
-    action: 'mailto:info@aimsgroup.com',
-    badge: 'Inquiries'
-  }
-];
+import { Phone, MessageSquare, Mail, ArrowUpRight, Sparkles } from 'lucide-react';
+import { useCompany } from '../../context/CompanyContext';
 
 export default function ContactChannels() {
-  return (
-    <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-slate-50 via-white to-slate-100 text-[#1A4A75] relative overflow-hidden border-b border-slate-200">
+  const { currentCompany } = useCompany();
 
-      {/* Subtle Background Pattern */}
-      <div className="absolute inset-0 opacity-[0.04] pointer-events-none bg-[radial-gradient(#1A4A75_1px,transparent_1px)] [background-size:32px_32px]" />
-      <div className="absolute -top-40 -left-40 w-96 h-96 bg-[#1A4A75]/5 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute -bottom-40 -right-40 w-96 h-96 bg-[#F1B030]/10 rounded-full blur-[140px] pointer-events-none" />
+  const QUICK_CONTACTS = [
+    {
+      title: 'Direct Telephony Line',
+      value: currentCompany.contactPhone,
+      detail: `Speak directly with our ${currentCompany.shortName} technical dispatch center.`,
+      icon: Phone,
+      action: `tel:${currentCompany.contactPhone.replace(/\s+/g, '')}`,
+      badge: '24/7 HELPLINE',
+      actionLabel: 'Call Dedicated Line',
+    },
+    {
+      title: 'WhatsApp Rapid Desk',
+      value: currentCompany.contactPhone,
+      detail: 'Instant equipment quotation, parts inventory checks, and spec sheets.',
+      icon: MessageSquare,
+      action: `https://wa.me/${currentCompany.contactPhone.replace(/[^0-9]/g, '')}`,
+      badge: 'RAPID MESSAGING',
+      actionLabel: 'Start WhatsApp Chat',
+    },
+    {
+      title: 'Corporate Email Dispatch',
+      value: currentCompany.contactEmail,
+      detail: 'Formal tender submissions, commercial proposals, and procurement audits.',
+      icon: Mail,
+      action: `mailto:${currentCompany.contactEmail}`,
+      badge: `${currentCompany.shortName.toUpperCase()}`,
+      actionLabel: 'Transmit Email',
+    },
+  ];
+
+  return (
+    <section id="channels" className="py-16 sm:py-24 bg-slate-50 text-[#07131D] relative overflow-hidden border-b border-slate-200 scroll-mt-28">
+
+      {/* Blueprint Grid */}
+      <div className="absolute inset-0 bg-[linear-gradient(to_right,#00000004_1px,transparent_1px),linear-gradient(to_bottom,#00000004_1px,transparent_1px)] bg-[size:4rem_4rem] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         {/* Section Header */}
-        <motion.div
-          initial={{ opacity: 0, y: -20 }}
+        <motion.div 
+          initial={{ opacity: 0, y: -30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="text-center max-w-2xl mx-auto mb-10 sm:mb-16"
+          transition={{ duration: 0.55 }}
+          className="text-center max-w-2xl mx-auto mb-12 sm:mb-16"
         >
-          <span className="text-[10px] font-bold tracking-widest uppercase px-3.5 py-1.5 rounded-full bg-[#1A4A75]/10 text-[#1A4A75] border border-[#1A4A75]/20 inline-block mb-3 shadow-xs">
-            Get In Touch
-          </span>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1A4A75] tracking-tight leading-snug">
-            We&apos;re Here to{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1a4a75] via-[#DFA01F] to-[#F1B030]">
-              Help You
-            </span>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-[#0B2545]/10 border border-[#0B2545]/20 text-[#0B2545] text-[10px] font-mono tracking-widest uppercase mb-4 font-bold">
+            <Sparkles className="w-3.5 h-3.5 text-[#D97706]" />
+            <span>COMMUNICATION CHANNELS // DIRECT DESK</span>
+          </div>
+
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-heading font-bold uppercase tracking-tight text-[#07131D] mb-4">
+            Priority Channels <br />
+            <span className="text-[#D97706]">For Immediate Response</span>
           </h2>
-          <p className="text-xs sm:text-sm font-medium text-[#64748B] mt-2.5 sm:mt-3 px-2 leading-relaxed">
-            Choose your preferred way to reach out to our team. We respond promptly to all inquiries.
+
+          <p className="text-slate-600 text-sm sm:text-base leading-relaxed font-normal">
+            Reach our engineering and sales coordinators through direct telephony, rapid WhatsApp dispatch, or encrypted corporate email.
           </p>
         </motion.div>
 
-        {/* Responsive Contact Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8">
+        {/* Channels Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          {QUICK_CONTACTS.map((item, idx) => {
+            const Icon = item.icon;
+            return (
+              <motion.div
+                key={item.title}
+                initial={{ opacity: 0, y: 25 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.45, delay: idx * 0.1 }}
+                className="bg-white border border-slate-200/90 hover:border-[#D97706]/40 rounded-sm p-8 flex flex-col justify-between hover:shadow-2xl transition-all duration-300 group"
+              >
+                <div>
+                  <div className="flex items-center justify-between mb-6">
+                    <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#D97706] bg-amber-50 border border-amber-200/60 px-3 py-1 rounded-full">
+                      {item.badge}
+                    </span>
 
-          {/* Quick Action Cards (Call, WhatsApp, Email) */}
-          <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-5">
-            {QUICK_CONTACTS.map((ch, idx) => {
-              const Icon = ch.icon;
-              return (
-                <motion.a
-                  key={ch.title}
-                  href={ch.action}
-                  target={ch.action.startsWith('http') ? '_blank' : undefined}
-                  rel={ch.action.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.4, delay: idx * 0.1 }}
-                  className="bg-white border border-slate-200/80 rounded-md p-5 sm:p-6 flex flex-col justify-between hover:border-[#F1B030] hover:shadow-xl active:scale-[0.99] transition-all duration-300 group shadow-md shadow-slate-200/50"
-                >
-                  <div>
-                    <div className="flex items-center justify-between mb-4 sm:mb-5">
-                      <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-md bg-[#1A4A75] text-[#F1B030] flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform">
-                        <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
-                      </div>
-                      <span className="text-[9px] sm:text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full bg-slate-100 text-[#1A4A75] border border-slate-200">
-                        {ch.badge}
-                      </span>
+                    <div className="w-12 h-12 rounded-sm bg-slate-50 border border-slate-200 flex items-center justify-center text-[#07131D] group-hover:bg-[#07131D] group-hover:text-[#F1B030] transition-colors shadow-xs">
+                      <Icon className="w-5 h-5" />
                     </div>
-
-                    <h3 className="text-xs sm:text-sm font-extrabold text-[#1A4A75] mb-1">
-                      {ch.title}
-                    </h3>
-                    <p className="text-xs font-bold text-[#1A4A75] mb-1.5 break-all">
-                      {ch.value}
-                    </p>
-                    <p className="text-[11px] sm:text-xs font-medium text-[#64748B] leading-relaxed">
-                      {ch.detail}
-                    </p>
                   </div>
 
-                  <div className="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#1A4A75]">
-                    <span className="text-[10px] uppercase tracking-wider font-bold">Connect</span>
-                    <ArrowUpRight className="w-3.5 h-3.5 text-[#F1B030] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                  <h3 className="text-xl sm:text-2xl font-heading font-bold uppercase tracking-tight text-[#07131D] mb-2">
+                    {item.title}
+                  </h3>
+
+                  <div className="text-base sm:text-lg font-mono font-bold text-[#07131D] mb-3 break-all">
+                    {item.value}
                   </div>
-                </motion.a>
-              );
-            })}
-          </div>
 
-          {/* Headquarters Location Card */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.4, delay: 0.3 }}
-            className="bg-[#1A4A75] text-white border border-slate-200/20 rounded-md p-5 sm:p-7 flex flex-col justify-between shadow-xl relative overflow-hidden group"
-          >
-            {/* Background Glow */}
-            <div className="absolute top-0 right-0 w-48 h-48 bg-[#F1B030]/10 rounded-full blur-3xl pointer-events-none" />
-
-            <div>
-              <div className="flex items-center justify-between mb-4 sm:mb-5">
-                <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-md bg-[#F1B030] text-[#1A4A75] flex items-center justify-center shadow-xs">
-                  <Building2 className="w-4 h-4 sm:w-5 sm:h-5" />
+                  <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-6 font-normal">
+                    {item.detail}
+                  </p>
                 </div>
-                <span className="text-[9px] sm:text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full bg-white/10 text-[#F1B030] border border-white/20">
-                  HQ Location
-                </span>
-              </div>
 
-              <h3 className="text-sm sm:text-base font-extrabold text-white mb-1">
-                Ahmedabad Head Office
-              </h3>
-              <p className="text-xs font-medium text-slate-200 mb-5 leading-relaxed flex items-start gap-2 mt-2">
-                <MapPin className="w-4 h-4 text-[#F1B030] shrink-0 mt-0.5" />
-                <span>
-                  A/7, Ratna Business Hub, Opp. BP Petrol Pump, Sanathal Changodar Road, Navapura, Ahmedabad – 382210, Gujarat
-                </span>
-              </p>
-            </div>
-
-            <a
-              href="https://maps.google.com/?q=Ratna+Business+Hub+Sanathal+Changodar+Road+Ahmedabad"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="pt-3.5 border-t border-white/15 flex items-center justify-between text-xs font-bold text-[#F1B030] hover:text-white transition-colors"
-            >
-              <span className="text-[10px] uppercase tracking-wider font-bold">Get Directions</span>
-              <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-            </a>
-          </motion.div>
-
+                <div className="pt-4 border-t border-slate-200">
+                  <a
+                    href={item.action}
+                    target={item.action.startsWith('http') ? '_blank' : undefined}
+                    rel={item.action.startsWith('http') ? 'noopener noreferrer' : undefined}
+                    className="inline-flex items-center justify-between w-full px-5 py-3 rounded-full bg-slate-50 hover:bg-[#07131D] text-[#07131D] hover:text-[#F1B030] border border-slate-200 text-xs font-heading font-bold uppercase tracking-wider transition-all shadow-xs cursor-pointer"
+                  >
+                    <span>{item.actionLabel}</span>
+                    <ArrowUpRight className="w-4 h-4" />
+                  </a>
+                </div>
+              </motion.div>
+            );
+          })}
         </div>
+
       </div>
     </section>
   );

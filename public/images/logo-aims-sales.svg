@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 64" fill="none" width="290" height="64">
+  <!-- Geometric Emblem with Gear / Equipment accent -->
+  <g transform="translate(4, 8)">
+    <rect x="0" y="0" width="48" height="48" rx="8" fill="#1A4A75" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M24 10 L38 38 L32 38 L24 22 L16 38 L10 38 Z" fill="#38BDF8"/>
+    <!-- Gear cog tooth accents -->
+    <circle cx="24" cy="27" r="4" fill="#F1B030"/>
+    <circle cx="24" cy="27" r="2" fill="#1A4A75"/>
+  </g>
+  <!-- Typography -->
+  <text x="64" y="32" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="22" fill="#FFFFFF" letter-spacing="1.5">AIMS</text>
+  <text x="132" y="32" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="14" fill="#38BDF8" letter-spacing="0.5">SALES &amp; SERVICES</text>
+  <rect x="64" y="38" width="195" height="15" rx="3" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="69" y="49" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="8.5" fill="#38BDF8" letter-spacing="1.5">PVT. LTD. // MACHINERY &amp; SERVICE</text>
+</svg>

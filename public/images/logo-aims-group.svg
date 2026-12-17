@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none" width="280" height="64">
+  <!-- Geometric Emblem -->
+  <g transform="translate(4, 8)">
+    <rect x="0" y="0" width="48" height="48" rx="8" fill="#1A4A75" stroke="#F1B030" stroke-width="2"/>
+    <path d="M24 10 L38 38 L32 38 L24 22 L16 38 L10 38 Z" fill="#F1B030"/>
+    <circle cx="24" cy="28" r="3" fill="#FFFFFF"/>
+    <rect x="18" y="34" width="12" height="2.5" rx="1" fill="#F1B030"/>
+  </g>
+  <!-- Typography -->
+  <text x="64" y="32" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="22" fill="#FFFFFF" letter-spacing="1.5">AIMS GROUP</text>
+  <rect x="64" y="38" width="180" height="15" rx="3" fill="#F1B030" fill-opacity="0.18" stroke="#F1B030" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="69" y="49" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="8.5" fill="#F1B030" letter-spacing="1.8">OF COMPANIES // MAIN GROUP</text>
+</svg>

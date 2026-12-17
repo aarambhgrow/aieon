@@ -17,7 +17,12 @@ export default function Home() {
         <BusinessImpact />
         <WhatWeDeliver />
         <WhyAeon />
-        <CallToAction />
+        <CallToAction 
+          badge="AIMS GROUP // INDUSTRIAL SOLUTIONS"
+          headline={<>Powering Gujarat Infrastructure with <span className="text-[#F1B030]">Heavy Machinery &amp; Lubrication</span></>}
+          description="Connect directly with our specialized engineers for customized equipment quotes, bulk synthetic oil supply, genuine parts dispatch, or turnkey crushing advice."
+          actionText="Request Equipment Quote"
+        />
       </main>
       <Footer />
     </div>

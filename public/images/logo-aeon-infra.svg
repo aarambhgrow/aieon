@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none" width="280" height="64">
+  <!-- Geometric Emblem with Layers / Infrastructure accent -->
+  <g transform="translate(4, 8)">
+    <rect x="0" y="0" width="48" height="48" rx="8" fill="#07131D" stroke="#F59E0B" stroke-width="2"/>
+    <path d="M24 10 L38 38 L32 38 L24 22 L16 38 L10 38 Z" fill="#F59E0B"/>
+    <!-- Stacked layers -->
+    <rect x="18" y="26" width="12" height="2" rx="1" fill="#FFFFFF"/>
+    <rect x="15" y="31" width="18" height="2" rx="1" fill="#F59E0B"/>
+    <rect x="12" y="36" width="24" height="2" rx="1" fill="#FFFFFF"/>
+  </g>
+  <!-- Typography -->
+  <text x="64" y="32" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="22" fill="#FFFFFF" letter-spacing="1.5">AEON</text>
+  <text x="135" y="32" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="14" fill="#F59E0B" letter-spacing="1">INFRA SOLUTIONS</text>
+  <rect x="64" y="38" width="185" height="15" rx="3" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-opacity="0.4" stroke-width="0.8"/>
+  <text x="69" y="49" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="8.5" fill="#F59E0B" letter-spacing="1.4">CRUSHING • TYRES • PROPEL EV</text>
+</svg>
